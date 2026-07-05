@@ -1,0 +1,29 @@
+gitlab:
+  url: https://gitlab.example.com
+  token: ${GITLAB_TOKEN}
+  per_page: 100
+
+forgejo:
+  url: https://forgejo.example.com
+  token: ${FORGEJO_TOKEN}
+
+mapping:
+  AI: AI
+  backend: Backend
+  frontend: Frontend
+  devops: DevOps
+
+git:
+  transport: ssh
+
+migration:
+  workers: 4
+  retry_count: 3
+  retry_delay_seconds: 5
+  skip_archived: true
+  overwrite_existing: false
+  temp_dir: .migration-tmp
+
+logging:
+  dir: logs
+
